@@ -10,12 +10,14 @@ fewer, for rescuing the clean top layer of rice whose bottom has
 burnt — practical, with no mushy texture, no burnt smell, and no
 charcoal flakes.
 
+A burnt pot does not have to mean a ruined dinner. This entry saves
+what is still good, strips out the smoky smell with one humble slice
+of bread, and keeps the grains firm — no scraping, no re-steaming,
+no soggy second attempt. Three moves, five minutes, dinner rescued.
+
 ## The three steps
 
-> 1. Spoon only the clean top rice into a fresh bowl; never scrape the
-> burnt bottom or black flakes. 2. Lay a slice of white bread on top,
-> cover 5 minutes to absorb the burnt smell, then discard it. 3. Fluff
-> gently and serve dry—no added water, no mush.
+> 1. Spoon only the clean top rice into a fresh bowl; never scrape the burnt bottom or black flakes. 2. Lay a slice of white bread on top, cover 5 minutes to absorb the burnt smell, then discard it. 3. Fluff gently and serve dry—no added water, no mush.
 
 ## Why it works
 
@@ -32,5 +34,6 @@ charcoal flakes.
 python3 main.py
 ```
 
-Prints the three steps and writes them to `/output/entry.txt`.
-No dependencies.
+Prints the three steps and writes them to `entry.txt` in
+`MAKEFUN_OUTPUT_DIR` if set, otherwise to `/output/entry.txt` when
+`/output` exists. No dependencies.
